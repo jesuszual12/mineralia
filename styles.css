@@ -1,0 +1,36 @@
+:root{
+  --bg1:#0b0b0f; --bg2:#121217; --panel:#0f1720; --accent:#e6b94a;
+  --ui:#e8e8e8; --muted:#9da7b2;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg1),var(--bg2));font-family:Inter,system-ui,Arial;color:var(--ui)}
+#gameWrap{display:flex;gap:18px;align-items:flex-start;padding:20px}
+canvas{background:#080808;border-radius:8px;box-shadow:0 12px 50px rgba(0,0,0,0.8);image-rendering:pixelated}
+.panel{width:320px;padding:14px;background:linear-gradient(180deg,#0b1114,#0f1719);border-radius:8px;border:1px solid rgba(255,255,255,0.04)}
+.panel h1{color:var(--accent);margin:0 0 8px 0}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+#hud{display:flex;flex-direction:column;gap:8px}
+#healthLabel{font-weight:700;color:#ff6b6b}
+#playerName{font-weight:700}
+.char-select{margin-top:12px;background:rgba(255,255,255,0.02);padding:8px;border-radius:6px}
+.char-select .title{font-size:13px;color:var(--muted);margin-bottom:6px}
+.char-select .chars{display:flex;gap:8px;flex-wrap:wrap}
+.charBtn{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:6px;border-radius:6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+.charBtn img{width:48px;height:48px;image-rendering:pixelated}
+.charBtn small{font-size:12px;color:var(--muted)}
+.charBtn.active{outline:2px solid var(--accent);box-shadow:0 6px 18px rgba(230,185,74,0.12)}
+.ui-top{position:fixed;left:18px;top:14px;z-index:15}
+#logo{width:120px;filter:drop-shadow(0 6px 10px rgba(0,0,0,0.6))}
+
+/* Modal / Start */
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:40}
+.modal .modal-card{background:linear-gradient(180deg,#151515,#1c1410);padding:20px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);width:420px;box-shadow:0 18px 80px rgba(0,0,0,0.8);text-align:center;color:#fff}
+.modal input{width:80%;padding:10px;border-radius:6px;border:1px solid #2b2b2b;background:#111;color:#fff;margin:12px 0}
+.btn{padding:10px 14px;border-radius:6px;border:0;background:#444;color:#fff;cursor:pointer;margin:6px}
+.btn.primary{background:var(--accent);color:#231b10;font-weight:700}
+.comic{position:fixed;left:50%;top:8%;transform:translateX(-50%);width:640px;padding:16px;background:rgba(34,18,10,0.95);border-radius:8px;color:#ffeccf;border:2px solid rgba(255,230,180,0.08);display:none;z-index:50}
+.hidden{display:none}
+
+/* end screen nicer */
+#endScreen .modal-card{width:480px}
+.exitImage{width:420px;border-radius:12px;margin-bottom:12px}

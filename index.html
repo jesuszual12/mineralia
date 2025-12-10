@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mineralia</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="ui-top">
+    <img id="logo" src="assets/logo.png" alt="Mineralia">
+  </div>
+
+  <div id="gameWrap">
+
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <aside class="panel">
+      <h1>Mineralia</h1>
+
+      <div id="hud">
+        <div id="playerName">Jugador: —</div>
+        <div id="levelLabel">Nivel 1</div>
+        <div id="healthLabel">Vida: ♥♥♥♥♥</div>
+        <div id="unlocksLabel">Personajes: Minero</div>
+      </div>
+
+      <div class="hint">
+        ← → mover · Espacio saltar · 1–4 cambiar personaje
+      </div>
+
+      <div class="char-select">
+        <div class="title">Selecciona personaje</div>
+        <div class="chars">
+          <button class="charBtn" data-id="0"><img src="assets/sprites/minero.png" alt=""><small>Minero</small></button>
+          <button class="charBtn" data-id="1"><img src="assets/sprites/ingeniero.png" alt=""><small>Ingeniero</small></button>
+          <button class="charBtn" data-id="2"><img src="assets/sprites/veterano.png" alt=""><small>Veterano</small></button>
+          <button class="charBtn" data-id="3"><img src="assets/sprites/quimico.png" alt=""><small>Químico</small></button>
+        </div>
+      </div>
+
+    </aside>
+
+   
+    <div id="startScreen" class="modal">
+      <div class="modal-card">
+        <h2>Bienvenido a Mineralia</h2>
+        <input id="usernameInput" placeholder="Tu nombre...">
+        <div class="row">
+          <button id="startBtn" class="btn primary">Iniciar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMIC / MENSAJES (opcional) -->
+    <div id="comicPanel" class="comic hidden">
+      <h3 id="comicTitle">Título</h3>
+      <p id="comicText">Texto...</p>
+      <small>Presiona ENTER para continuar</small>
+    </div>
+
+    <!-- FINAL -->
+    <div id="endScreen" class="modal hidden">
+      <div class="modal-card">
+        <!-- uso de exit.png como imagen dentro del modal -->
+        <img src="assets/backgrounds/exit.png" alt="Salida" class="exitImage">
+        <h2>¡Saliste a la superficie!</h2>
+        <p>¡Felicidades! Has escapado de la mina.</p>
+        <button id="restartBtn" class="btn primary">Volver al inicio</button>
+      </div>
+    </div>
+
+  </div>
+
+<script src="game.js"></script>
+</body>
+</html>
